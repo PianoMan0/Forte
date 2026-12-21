@@ -4,7 +4,7 @@ import sys
 # Ensure the `encodings` package is available at runtime and not packed
 # inside the zip archive where the runtime bootstrap may not find it.
 build_exe_options = {
-      "packages": ["encodings"],
+      "packages": ["encodings", "pygame", "tzdata"],
       "include_files": [],
       # Keep encodings out of the zip so Python's bootstrap can import it.
       "zip_include_packages": ["*"],
